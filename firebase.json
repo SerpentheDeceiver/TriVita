@@ -1,0 +1,25 @@
+{
+    "flutter": {
+        "platforms": {
+            "android": {
+                "default": {
+                    "projectId": "trivita-31e00",
+                    "appId": "1:456929391767:android:a0ea78161be626874a65d2",
+                    "fileOutput": "android/app/google-services.json"
+                }
+            },
+            "dart": {
+                "lib/firebase_options.dart": {
+                    "projectId": "trivita-31e00",
+                    "configurations": {
+                        "android": "1:456929391767:android:a0ea78161be626874a65d2",
+                        "ios": "1:456929391767:ios:a0ea78161be626874a65d2",
+                        "macos": "1:456929391767:ios:a0ea78161be626874a65d2",
+                        "web": "1:456929391767:web:4c1e96357a1a8e883bc8e8",
+                        "windows": "1:456929391767:web:d960112992ca396d3bc8e8"
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "456929391767",
+    "project_id": "trivita-31e00",
+    "storage_bucket": "trivita-31e00.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:456929391767:android:a0ea78161be626874a65d2",
+        "android_client_info": {
+          "package_name": "com.example.trivita"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "456929391767-rdsbvpqudkoum4u4mrk1j11f1islm8b9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.trivita",
+            "certificate_hash": "385729be320fa2e62cc533000b1b2b0e6d1797bc"
+          }
+        },
+        {
+          "client_id": "456929391767-n25o5n5sm9lbii5ibidu1hk2qskaf7h5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAysvZs0mS7L6Tr0L_HlvZZnqYeb0Fr23g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "456929391767-n25o5n5sm9lbii5ibidu1hk2qskaf7h5.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "456929391767-m0aslbinkta8mkmljm8j0a54v9unrk2m.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.trivita"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
